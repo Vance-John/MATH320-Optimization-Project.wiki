@@ -1,4 +1,4 @@
-# Phase 1 --- Problem Definition & Mathematical Setup {#phase-1-problem-definition-mathematical-setup .unnumbered}
+# Phase 1 --- Problem Definition & Mathematical Setup 
 
 This phase establishes the precise mathematical formulation needed to
 train a one-hidden-layer neural network using BFGS and L-BFGS.
