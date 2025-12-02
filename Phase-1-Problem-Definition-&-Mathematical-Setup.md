@@ -1,4 +1,4 @@
-# Phase 1 --- Problem Definition & Mathematical Setup 
+# Phase 1 --- Problem Definition & Mathematical Setup {#phase-1-problem-definition-mathematical-setup .unnumbered}
 
 This phase establishes the precise mathematical formulation needed to
 train a one-hidden-layer neural network using BFGS and L-BFGS.
@@ -20,8 +20,9 @@ correct and well-defined objective function and gradient.
 Hidden-layer activation: $$h = \tanh(z_1)$$
 
 Output-layer activation (softmax):
-$$\hat{y}_k = \frac{\exp(z_{2k})}{\sum_{j=1}^{10} \exp(z_{2j}}}$$
-
+$$
+\hat{y}_k = \frac{\exp(z_{2k})}{\sum_{j=1}^{10} \exp(z_{2j})}
+$$
 Architecture summary: $$x \in \mathbb{R}^{784}
 \rightarrow \tanh(W_1 x + b_1)
 \rightarrow \text{softmax}(W_2 h + b_2)$$
@@ -169,5 +170,3 @@ $$\min_{w \in \mathbb{R}^p} E(w)$$
 -   Random seeds fixed
 
 -   Final problem summary compiled
-
-
